@@ -42,7 +42,7 @@ export function Footer() {
       </div>
 
       <div className="relative border-t border-border/40 py-6 text-center text-xs text-muted-foreground">
-        © {new Date().getFullYear()} Crumb & Co. Baked with love. ·{" "}
+      {new Date().getFullYear()}Created by. Eaglines Limited ·{" "}
         <Link to="/menu" className="hover:text-primary">Order online</Link>
       </div>
     </footer>
