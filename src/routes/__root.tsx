@@ -63,21 +63,48 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Crumb & Co. —" },
-      { name: "description", content: "Handcrafted breads, pastries, cakes and desserts baked daily. Order online for pickup or delivery from Crumb & Co." },
-      { property: "og:title", content: "Crumb & Co. — Artisan Bakery" },
-      { property: "og:description", content: "Handcrafted breads, pastries, cakes and desserts baked daily." },
+
+      // Browser Title
+      { title: "Crumb & Co. | Artisan Bakery" },
+
+      // SEO
+      {
+        name: "description",
+        content:
+          "Handcrafted breads, pastries, cakes and desserts baked daily. Order online for pickup or delivery from Crumb & Co.",
+      },
+
+      // Open Graph
+      {
+        property: "og:title",
+        content: "Crumb & Co. | Artisan Bakery",
+      },
+      {
+        property: "og:description",
+        content:
+          "Handcrafted breads, pastries, cakes and desserts baked daily.",
+      },
     ],
+
     links: [
       { rel: "stylesheet", href: appCss },
+
+      { rel: "icon", href: "/favicon.ico" },
+
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      {
+        rel: "preconnect",
+        href: "https://fonts.gstatic.com",
+        crossOrigin: "anonymous",
+      },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600;700&display=swap",
+        href:
+          "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600;700&display=swap",
       },
     ],
   }),
+
   shellComponent: RootShell,
   component: RootComponent,
   notFoundComponent: NotFoundComponent,
